@@ -11,7 +11,7 @@ namespace APIVerve.API.GlobalStockMarket
     public class GlobalStockMarketQueryOptions
     {
         /// <summary>
-        /// ISO 2-letter country code
+        /// ISO 2-letter country code. UK and EL are accepted for GB and GR
         /// </summary>
         [JsonProperty("country")]
         public string Country { get; set; }
