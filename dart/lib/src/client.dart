@@ -49,7 +49,7 @@ final _formatPatterns = {
 /// For more information, visit: https://apiverve.com/marketplace/globalstockmarket?utm_source=dart&utm_medium=referral&utm_content=readme
 ///
 /// Parameters:
-/// * [country] (required) - ISO 2-letter country code [minLength: 2, maxLength: 2]
+/// * [country] (required) - ISO 2-letter country code. UK and EL are accepted for GB and GR [minLength: 2, maxLength: 2]
 /// * [year] - Year to retrieve data for (2000-present). Requires month parameter. [min: 2000, max: 2030]
 /// * [month] - Month to retrieve data for (1-12). Required when year is specified. [min: 1, max: 12]
 /// * [history] - Include the 12 monthly readings ending at the returned month
